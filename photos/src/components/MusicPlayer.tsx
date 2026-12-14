@@ -41,7 +41,7 @@ export function MusicPlayer() {
       await audio.play();
       const t0 = performance.now();
       const step = (t: number) => {
-        const k = Math.min(1, (t - t0) / 2000);
+        const k = Math.min(1, Math.max(0, (t - t0) / 2000)); // rAF time can precede t0
         audio.volume = TARGET_VOLUME * k; // (iPhones ignore volume — that's fine)
         if (k < 1 && !audio.paused) requestAnimationFrame(step);
       };

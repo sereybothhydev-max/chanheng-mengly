@@ -6,10 +6,7 @@ export const WEDDING = {
   coupleNames: "ហ៊ី ម៉េងលី និង សុខ ច័ន្ទហេង",
   /** Shown under the names — any text works. */
   dateLabel: "ថ្ងៃអាទិត្យ ទី២០ ខែធ្នូ ឆ្នាំ២០២៦",
-  venue: "សួនចម្ការចាស់",
   hashtag: "#MenglyAndChanheng",
-  welcome:
-    "សូមជួយយើងមើលថ្ងៃពិសេសនេះតាមរយៈភ្នែករបស់អ្នក។ សូមចែករំលែករូបថត និងវីដេអូទាំងអស់ដែលអ្នកបានថត ទោះធម្មជាតិ ព្រិល ឬស្រស់ស្អាត យើងចង់បានទាំងអស់។",
   /** Used as the name of the .zip when the couple downloads everything. */
   archiveName: "mengly-and-chanheng-wedding",
 } as const;

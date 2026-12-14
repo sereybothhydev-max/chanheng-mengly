@@ -56,7 +56,7 @@ wedding-photos/
 │   ├── hooks/
 │   │   └── useLiveMedia.ts        ← loads gallery + realtime updates
 │   └── lib/
-│       ├── config.ts              ← ✏️ EDIT ME: names, date, venue, limits
+│       ├── config.ts              ← ✏️ EDIT ME: names, date, limits
 │       ├── validation.ts          ← file type/size rules (browser + server)
 │       ├── upload-client.ts       ← upload with progress, thumbnails, wake lock
 │       ├── media-feed.ts          ← gallery queries + realtime subscription
@@ -157,9 +157,7 @@ Open **http://localhost:3000** — upload a photo and watch it appear. Open **ht
 export const WEDDING = {
   coupleNames: "ហ៊ី ម៉េងលី និង សុខ ច័ន្ទហេង", // split on "និង" into two lines
   dateLabel: "ថ្ងៃអាទិត្យ ទី២០ ខែធ្នូ ឆ្នាំ២០២៦",
-  venue: "សួនចម្ការចាស់",
   hashtag: "#MenglyAndChanheng",
-  welcome: "សូមជួយយើងមើលថ្ងៃពិសេសនេះ…",
   archiveName: "mengly-and-chanheng-wedding",
 };
 ```

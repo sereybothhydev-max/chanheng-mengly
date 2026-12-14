@@ -42,7 +42,8 @@ export default function HomePage() {
 
         <div className="animate-fade-up" style={{ animationDelay: "260ms" }}>
           <Ornament className="mx-auto mt-6 h-5 w-48 text-gold-400" />
-          <p className="shadow-text mt-4 text-[0.95rem] text-ivory/90">{WEDDING.dateLabel}</p>        </div>
+          <p className="shadow-text mt-4 text-[0.95rem] text-ivory/90">{WEDDING.dateLabel}</p>
+        </div>
       </header>
 
       <GuestApp />
